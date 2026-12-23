@@ -10,7 +10,7 @@
 <p id="msg"></p>
 <div id="painel" hidden><div class="sem-print"><input id="busca" placeholder="Buscar"><select id="cliente"></select><select id="urgencia"></select><select id="status"></select><label>De <input id="de" type="date"></label><label>Até <input id="ate" type="date"></label><button id="pdf" type="button">Gerar PDF</button><button id="csv" type="button">Baixar para Excel</button></div><div class="rolagem"><table id="tabela"></table></div></div>
 </main><script>
-const URL_BASE='https://gcdmqttbnwvznbuqakaa.supabase.co.',KEY='sb_publishable_y56nJDWNz6PC3zuqW6vIHA_XPPxC-AW';
+const URL_BASE='https://gcdmqttbnwvznbuqakaa.supabase.co',KEY='sb_publishable_y56nJDWNz6PC3zuqW6vIHA_XPPxC-AW';
 const $=id=>document.getElementById(id);
 const colunas=[['protocolo','Protocolo'],['criado_em','Data'],['nome','Nome'],['telefone','Telefone'],['cliente','Cliente'],['tipo','Tipo'],['marca','Marca'],['capacidade','Capacidade'],['patrimonio','Patrimônio'],['localizacao','Local'],['defeitos','Defeitos'],['outro_defeito','Detalhes'],['urgencia','Urgência'],['status','Status']];
 let dados=[],visiveis=[],token='';const fotos={};
